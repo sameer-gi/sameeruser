@@ -1,0 +1,158 @@
+css_code = """
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: #333;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.quote-box {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.quote-text {
+  font-size: 1.6rem;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.quote-author {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  font-family: 'Poppins', sans-serif;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  background-color: #3498db;
+  color: white;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+button.saved {
+  background-color: #e74c3c;
+}
+
+button.saved:hover {
+  background-color: #c0392b;
+}
+
+#toggleFavoritesBtn {
+  margin-top: 1rem;
+  background-color: #2ecc71;
+}
+
+#toggleFavoritesBtn:hover {
+  background-color: #27ae60;
+}
+
+#clearFavoritesBtn {
+  background-color: #f39c12;
+}
+
+#clearFavoritesBtn:hover {
+  background-color: #e67e22;
+}
+
+.favorites {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, padding 0.3s ease;
+  background-color: #fff;
+  border-top: 2px solid #eee;
+  padding: 0 1rem;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 0 0 1rem 1rem;
+  margin-top: 1.5rem;
+}
+
+.favorites.visible {
+  max-height: 600px;
+  padding: 1.5rem;
+}
+
+.favorites h3, .favorites h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-weight: 600;
+  text-align: center;
+}
+
+.favorites ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.favorites li {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.favorites li button {
+  background-color: #e74c3c;
+  color: white;
+  font-size: 0.9rem;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.favorites li button:hover {
+  background-color: #c0392b;
+}
